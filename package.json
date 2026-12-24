@@ -1,0 +1,46 @@
+{
+  "name": "sic-escrow-openai-agents",
+  "version": "0.1.0",
+  "description": "OpenAI Agents SDK (@openai/agents) integration for SIC USDC task escrow via sic-escrow-mcp",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "demo": "./scripts/run-demo.sh --dry-run",
+    "demo:execute": "./scripts/run-demo.sh --execute"
+  },
+  "keywords": [
+    "openai-agents",
+    "sic-escrow",
+    "sic-escrow-mcp",
+    "mcp",
+    "usdc",
+    "escrow",
+    "base",
+    "ai-agents"
+  ],
+  "dependencies": {
+    "@openai/agents": "^0.25.0",
+    "sic-escrow-mcp": "^0.1.0",
+    "viem": "^2.38.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
